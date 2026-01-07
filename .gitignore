@@ -1,0 +1,7 @@
+config.json
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+venv/
+login_page_debug.html

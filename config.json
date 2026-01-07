@@ -1,0 +1,18 @@
+{
+    "tryrating": {
+        "email": "YOUR_EMAIL_HERE",
+        "password": "YOUR_PASSWORD_HERE"
+    },
+    "gmail": {
+        "sender_email": "YOUR_GMAIL_HERE",
+        "app_password": "YOUR_APP_PASSWORD_HERE"
+    },
+    "notification": {
+        "recipient_email": "YOUR_NOTIFICATION_EMAIL_HERE"
+    },
+    "settings": {
+        "check_interval_minutes": 15,
+        "login_url": "https://tryrating.com/login",
+        "dashboard_url": "https://www.tryrating.com/app/survey/rate"
+    }
+}
